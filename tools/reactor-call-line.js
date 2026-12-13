@@ -61,6 +61,12 @@ const CORE_LINE = [
   { name: 'BB v3',        addr: '0x5375817c1798d43036d3b2DAAfaFB8e2247bAcF2', abi: 'spore' },
   { name: 'EB v3',        addr: '0x361A4E356847c5a0C60B510b2531b640aC51f090', abi: 'spore' },
 
+  // --- Music-band reactors (sealed, admin=0x0 — verified live SporeABI, execute() callable) ---
+  { name: 'EBM band',     addr: '0xA01B92024ee8cb18C3527C1453EF904A1e405095', abi: 'spore' },
+  { name: 'RISH band',    addr: '0x98D55914FB91A740D91cDdfFb9287594442A542a', abi: 'spore' },
+  { name: 'BONGO band',   addr: '0xA607F5Ea59D61D7650644E5582e06565d4fea76E', abi: 'spore' },
+  { name: 'DGT band',     addr: '0x6ab04d2d9017eEa03E43fED0f4dE5Bf6BFf7200c', abi: 'spore' },
+
   // --- MycoPad hub (processes band + launched token fees) ---
   { name: 'MycoPad',      addr: '0xF5B9Fc40080aAcC262f078eCE374A2268dcdb045', abi: 'spore' },
 
